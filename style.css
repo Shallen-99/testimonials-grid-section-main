@@ -1,3 +1,5 @@
+/* SWITCH TO GRID */
+
 body{
     font-size: 13px;
 }
@@ -11,24 +13,40 @@ body{
 .daniel{
     border: solid;
     background-color: hsl(263, 55%, 52%);
+    border-radius: 10px;
+    max-width: auto;
+    max-height: auto;
 }
 
 .jonathan{
     border: solid;
     background-color: hsl(217, 19%, 35%);
+    border-radius: 10px;
+    max-width: auto;
+    max-height: auto;
 }
 
 .jeanette{
     border: solid;
     background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    max-width: auto;
+    max-height: auto;
 }
 
 .patrick{
     border: solid;
     background-color: hsl(219, 29%, 14%);
+    border-radius: 10px;
+    max-width: auto;
+    max-height: auto;
 }
 
 .kira{
+    display: flex;
     border: solid;
     background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    max-width: auto;
+    max-height: auto;
 }
